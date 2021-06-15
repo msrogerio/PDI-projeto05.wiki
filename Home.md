@@ -21,11 +21,11 @@
 `title()` - Add title. _(mathworks.com/help/matlab/ref/title.html?searchHighlight=title&s_tid=srchtitle)_<br>
 `imhist()` - Histogram of image data. _(https://www.mathworks.com/help/images/ref/imhist.html?searchHighlight=imhist&s_tid=srchtitle)_<br>
 `double()` - Double-precision arrays. _(https://www.mathworks.com/help/matlab/ref/double.html?s_tid=doc_ta)_<br>
-`im2double()` - Convert image to double precision. _(https://www.mathworks.com/help/matlab/ref/im2double.html?searchHighlight=im2double&s_tid=srchtitle)_
-`imresize()` - Resize image. _(https://www.mathworks.com/help/images/ref/imresize.html?searchHighlight=imresize&s_tid=srchtitle)_
-`size()` - Array size. _(https://www.mathworks.com/help/matlab/ref/size.html?searchHighlight=size&s_tid=srchtitle)_
-`imnoise()` - Add noise to image. _(https://www.mathworks.com/help/images/ref/imnoise.html?searchHighlight=imnoise&s_tid=srchtitle)_
-`medfilt2()` - 2-D median filtering. _(https://www.mathworks.com/help/images/ref/medfilt2.html?searchHighlight=medfilt2&s_tid=srchtitle)_
+`im2double()` - Convert image to double precision. _(https://www.mathworks.com/help/matlab/ref/im2double.html?searchHighlight=im2double&s_tid=srchtitle)_<br>
+`imresize()` - Resize image. _(https://www.mathworks.com/help/images/ref/imresize.html?searchHighlight=imresize&s_tid=srchtitle)_<br>
+`size()` - Array size. _(https://www.mathworks.com/help/matlab/ref/size.html?searchHighlight=size&s_tid=srchtitle)_<br>
+`imnoise()` - Add noise to image. _(https://www.mathworks.com/help/images/ref/imnoise.html?searchHighlight=imnoise&s_tid=srchtitle)_<br>
+`medfilt2()` - 2-D median filtering. _(https://www.mathworks.com/help/images/ref/medfilt2.html?searchHighlight=medfilt2&s_tid=srchtitle)_<br>
 
 --
 ### Useful commands:
